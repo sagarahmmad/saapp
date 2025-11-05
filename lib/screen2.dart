@@ -45,7 +45,7 @@ class Screen2 extends StatelessWidget {
                   },
                   leading: const Icon(Icons.home),
                   title: const Text("Home"),
-                  subtitle: const Text("Welcome to our new app 2025"),
+                  subtitle: const Text("Welcome to our new app"),
                   trailing: const Icon(Icons.arrow_forward_ios_outlined),
                 ),
                 const ListTile(
@@ -96,7 +96,7 @@ class Screen2 extends StatelessWidget {
               onPressed: () {
                 DialogBox(context);
               },
-              child: const Text("Another Buttonn"),
+              child: const Text("Another Button"),
             ),
             InkWell(
               splashColor: Colors.black,
